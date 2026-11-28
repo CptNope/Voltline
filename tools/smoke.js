@@ -459,7 +459,8 @@ for (const s of [0, 1, 2, 5, 7, 8]) { // 0.17.1 mid-bosses: lock, beat, walls ba
   check('the boss layer is off above half health', G.get('mus').layer === false);
   B.hp = 12; G.step(2, {}); check('the boss layer turns on below half health', G.get('mus').layer === true);
   const fs = require('fs'), html = fs.readFileSync(__dirname + '/../index.html', 'utf8'), sw = fs.readFileSync(__dirname + '/../sw.js', 'utf8');
-  check('the page makes no third-party requests', !/https?:\/\/(?!github\.com|cptnope)/.test(html.replace(/<a [^>]*>/g, '')) && fs.existsSync(__dirname + '/../fonts/chakra-petch-latin-700-normal.woff2') && /fonts\/chakra-petch-latin-700/.test(sw));
+  // Links, meta tags and structured data name other sites without loading anything from them, so they are left out.
+  check('the page makes no third-party requests', !/https?:\/\/(?!github\.com|cptnope)/.test(html.replace(/<a [^>]*>/g, '').replace(/<meta [^>]*>/g, '').replace(/<link rel="author"[^>]*>/g, '').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')) && fs.existsSync(__dirname + '/../fonts/chakra-petch-latin-700-normal.woff2') && /fonts\/chakra-petch-latin-700/.test(sw));
 }
 
 { // 1.0 prep: Endless run

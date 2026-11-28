@@ -2,6 +2,13 @@
 
 Versions are informal milestones. Newest first.
 
+## 0.21.3 — Search and sharing
+
+- The page title now reads "Voltline: Free Neon Action Platformer in Your Browser | Jeremy Anderson Tech", with a meta description, Open Graph and Twitter card tags (title, description and the 1200×450 hero image), an author link and `VideoGame` structured data (JSON-LD). The structured data lists the itch.io page, the project page on jeremyanderson.tech and this repository as the same game, and Jeremy Anderson Tech as author and publisher.
+- The header and the line under the game link to jeremyanderson.tech, the project page and the itch.io page, as well as the donate page. On GitHub Pages these are ordinary links, unlike itch.io and GitHub, which mark outbound links nofollow.
+- The smoke test for third-party requests now ignores links, meta tags and structured data, which name other sites without loading anything from them.
+- Offline cache bumped to v29.
+
 ## 0.21.2 — Donate links
 
 - Links to the itch.io donate page (https://cptnope.itch.io/voltline/donate): one in the page header and one in a line under the game. Both open in a new tab. Inside the itch.io embed the header is hidden, and the line under the game sits below it with the other panels.

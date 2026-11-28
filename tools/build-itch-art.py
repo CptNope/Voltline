@@ -60,3 +60,10 @@ shot=Image.open(R+'screenshots/01-prism-grid.png').convert('RGBA')
 shot=Image.alpha_composite(shot,Image.new('RGBA',(W,H),BG+(150,)))
 top=Image.new('RGBA',(W,H),BG+(255,)); shot=Image.composite(top,shot,vgrad(W,H,255,0,40,110))
 shot.convert('RGB').save(O+'embed-bg.png')
+# Website project page hero 1200x450 (jeremyanderson.tech): Prism Grid scene widened, dimmed on the left, logo on top
+W,H=1200,450
+shot=Image.open(R+'screenshots/01-prism-grid.png').convert('RGBA').crop((0,60,960,420)).resize((W,H),Image.LANCZOS)
+dark=Image.new('RGBA',(W,H),BG+(255,)); m=Image.linear_gradient('L').rotate(90).resize((W,H)).transpose(Image.FLIP_LEFT_RIGHT).point(lambda v:int(40+v*.75))
+shot=Image.composite(dark,shot,m)
+lg=logo.resize((700,210),Image.LANCZOS); shot.alpha_composite(lg,(40,(H-210)//2))
+shot.convert('RGB').save(O+'site-hero.png')

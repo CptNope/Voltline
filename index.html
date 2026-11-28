@@ -72,6 +72,9 @@ kbd{font:inherit;font-size:13px;color:var(--ink);background:#2a1650;border:1px s
 .embed body{background:#0d0520;min-height:0}
 .embed main{max-width:none;padding:0 0 24px}
 .embed header{display:none}
+.hsup{margin:0 0 0 auto!important}.hsup a{color:#ffce5c;text-underline-offset:.2em}.hsup a:hover{color:#fff}
+.sup{margin:18px 0 0;color:var(--dim);font-size:15px}.sup a{color:#ffce5c;text-underline-offset:.2em}.sup a:hover{color:#fff}.sup a:focus-visible{outline:2px solid #ffce5c;outline-offset:2px}
+.embed .sup{margin-left:12px;margin-right:12px}
 .embed .cab{display:flex;align-items:center;justify-content:center;height:100vh;height:100dvh;padding:0;border:0;border-radius:0;box-shadow:none;background:#0d0520}
 .embed .screen{width:min(100%,100dvh*480/272);border-radius:0}
 .embed .ctrl,.embed .edp,.embed .prog{margin-left:12px;margin-right:12px}
@@ -86,7 +89,7 @@ kbd{font:inherit;font-size:13px;color:var(--ink);background:#2a1650;border:1px s
 </head>
 <body>
 <main>
-<header><h1>Voltline</h1><p>Six sectors, six wardens, one fortress. Beat each warden, take its weapon, find their weak points.</p></header>
+<header><h1>Voltline</h1><p>Six sectors, six wardens, one fortress. Beat each warden, take its weapon, find their weak points.</p><p class="hsup">Free to play · <a href="https://cptnope.itch.io/voltline/donate" target="_blank" rel="noopener">Donate on itch.io</a></p></header>
 <div class="cab"><div class="screen" id="screen" tabindex="0"><canvas id="game" aria-label="Voltline game screen"></canvas></div></div>
 <div class="pad" id="pad">
 <div class="dpad">
@@ -124,6 +127,7 @@ kbd{font:inherit;font-size:13px;color:var(--ink);background:#2a1650;border:1px s
 <textarea id="progCode" rows="3" spellcheck="false" aria-label="Progress code"></textarea>
 <div class="edrow"><button type="button" id="progCopy">Copy progress code</button><button type="button" id="progLoad">Load progress code</button><button type="button" id="progReport">Copy playtest report</button><span id="progMsg" role="status"></span></div>
 </details>
+<p class="sup">Voltline is free. Enjoying it? <a href="https://cptnope.itch.io/voltline/donate" target="_blank" rel="noopener">Support it with a donation on itch.io</a></p>
 </main>
 <script src="js/core.js"></script>
 <script src="js/world.js"></script>

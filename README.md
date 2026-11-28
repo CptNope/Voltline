@@ -4,7 +4,7 @@ A vector-graphics action platformer for the browser. Run, jump, slide, swim and 
 
 Everything is drawn live as glowing strokes on a canvas and every sound is synthesized in the browser, so the game has no image or audio files. It's plain HTML and JavaScript with no build step and no dependencies.
 
-> **Play it:** **https://cptnope.github.io/Voltline/**, served by GitHub Pages from `main`, or on itch.io at **https://cptnope.itch.io/voltline** (free, donations welcome). You can also open `index.html` straight from a download.
+> **Play it:** **https://cptnope.github.io/Voltline/**, served by GitHub Pages from `main`, or on itch.io at **https://cptnope.itch.io/voltline** (free, donations welcome: **[donate](https://cptnope.itch.io/voltline/donate)**). More about the game: [Voltline on jeremyanderson.tech](https://jeremyanderson.tech/project/voltline-neon-browser-platformer/). You can also open `index.html` straight from a download.
 
 ![checks](https://github.com/CptNope/Voltline/actions/workflows/checks.yml/badge.svg) ![license: MIT](https://img.shields.io/badge/license-MIT-5ef2c4)
 
@@ -26,6 +26,7 @@ Everything is drawn live as glowing strokes on a canvas and every sound is synth
 - [Development tools](#development-tools)
 - [Documentation](#documentation)
 - [Status](#status)
+- [Support](#support)
 - [License](#license)
 
 ---
@@ -372,6 +373,12 @@ Contribution workflow and conventions are in [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Status
 
 All content is in place and covered by the automated checks above, but the game hasn't been play-tested by people yet. Difficulty, boss pacing and music volume are first-pass values. See [ROADMAP.md](ROADMAP.md) for what's planned and what's known to need work.
+
+## Support
+
+Voltline is free, with no ads and no purchases. If you enjoy it, **[a donation on itch.io](https://cptnope.itch.io/voltline/donate)** helps more games get made. The **Sponsor** button at the top of this repository links to the same page, and so do the page header and the line under the game.
+
+Bugs and questions: [open an issue](https://github.com/CptNope/Voltline/issues) or email info@jeremyanderson.tech.
 
 ## License
 

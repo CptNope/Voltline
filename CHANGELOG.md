@@ -2,6 +2,13 @@
 
 Versions are informal milestones. Newest first.
 
+## 0.21.2 — Donate links
+
+- Links to the itch.io donate page (https://cptnope.itch.io/voltline/donate): one in the page header and one in a line under the game. Both open in a new tab. Inside the itch.io embed the header is hidden, and the line under the game sits below it with the other panels.
+- `.github/FUNDING.yml` gives the repository a **Sponsor** button that links to the same page.
+- The README has a Support section, and its Play line links to the donate page and the project page on jeremyanderson.tech. The fact sheet and itch.io notes link to the donate page too.
+- Offline cache bumped to v28.
+
 ## 0.21.1 — itch.io release
 
 - **On itch.io:** https://cptnope.itch.io/voltline, free with donations welcome, playable in the browser.

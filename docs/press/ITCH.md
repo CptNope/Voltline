@@ -11,7 +11,7 @@ Voltline
 A neon vector platformer: beat six wardens, take their weapons, outrun the null wave.
 
 ## Classification
-Game · Platformer · Released in browser · Free
+Game · Platformer · Released in browser · Free, "$0 or donate"
 
 ## Tags
 platformer, action, retro, vector, neon, boss-battle, speedrun, level-editor, accessibility, singleplayer
@@ -30,7 +30,7 @@ Run, jump, slide and shoot through seven hand-built stages drawn entirely in glo
 - Keyboard, gamepad and touch; fully remappable
 - Assist modes, slower game speeds, high contrast, large text and reduced flashing
 
-Free, open source (MIT), about 600 KB, no tracking, works offline once loaded.
+Free, open source (MIT), about 600 KB, no tracking, works offline once loaded. Donations: https://cptnope.itch.io/voltline/donate
 
 ## Controls
 Arrows / WASD to move · Z or Space to jump · X to fire (hold to charge) · Down + Jump to slide · Q / E to switch weapons · Enter to pause. Gamepads and touch work too. Press O for settings.

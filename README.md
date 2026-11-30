@@ -6,7 +6,7 @@ Everything is drawn live as glowing strokes on a canvas and every sound is synth
 
 > **Play it:** **https://cptnope.github.io/Voltline/**, served by GitHub Pages from `main`, or on itch.io at **https://cptnope.itch.io/voltline** (free, donations welcome: **[donate](https://cptnope.itch.io/voltline/donate)**). More about the game: [Voltline on jeremyanderson.tech](https://jeremyanderson.tech/project/voltline-neon-browser-platformer/). You can also open `index.html` straight from a download.
 
-![checks](https://github.com/CptNope/Voltline/actions/workflows/checks.yml/badge.svg) ![license: MIT](https://img.shields.io/badge/license-MIT-5ef2c4)
+![checks](https://github.com/CptNope/Voltline/actions/workflows/checks.yml/badge.svg) ![license: MIT](https://img.shields.io/badge/license-MIT-5ef2c4) [![Discord](https://img.shields.io/badge/Discord-join%20the%20chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/eXWcYpUf4T)
 
 ---
 
